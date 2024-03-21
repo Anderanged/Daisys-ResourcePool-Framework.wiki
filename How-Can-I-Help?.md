@@ -1,6 +1,6 @@
-This repo is built with late nights, early mornings, and the type of focus that makes Adderall 'enjoyers' jealous. However, I can't test every single use-case or account for every possible interaction. That comes from the community and myself, actually using this thing. I also can't spend all my free time pursuing optimization or implementing every little feature I think of, or this thing wouldn't be out. That too can come from the community. 
+This repo is built with late nights, early mornings, and the type of focus that makes Adderall 'enjoyers' jealous. However, I can't test every single use-case or account for every possible interaction. That comes from the community and myself, actually using this thing. I also can't spend all my free time pursuing optimization or implementing every little feature others or I think of, or this thing wouldn't be out. But the community can.
 
-If it were not clear, that is an invitation to make modifications and add features to this mod.
+If it were not clear, that is an invitation to make modifications and add features to this mod. I will be the only manager of this repo, and I *will not under any circumstances* claim ownership for any community contributions. Your contributions will be recorded and cited.
 
 With that in mind, please consider the following guidelines:
 
@@ -15,4 +15,7 @@ With that in mind, please consider the following guidelines:
 - Fork the repository, make your modifications, and create a pull request.
 - If the impact of the change you made is not self evident, you need to explain your reasoning for the change.
 
-To echo CBATeam, the less work I have to do to bring your contributions to standard, or recreating your errors and bugs, the more likely your suggestions are to be added.
+To echo CBATeam, the less work I have to do to bring your contributions to standard, or recreate your errors and bugs, the more likely your suggestions are to be added.
+
+
+![rpf_icon_128](https://github.com/Anderanged/Daisys-ResourcePool-Framework/assets/92063434/322f727e-b47c-4143-814c-f81646a3ce85) Cheers.
