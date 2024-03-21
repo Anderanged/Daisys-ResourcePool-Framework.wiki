@@ -2,11 +2,11 @@
 
 ## DSY_rpf_fnc_createPool
 
-### Use
+**-- Use**
 
 Creates a new resource pool with the given parameters.
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that you want to create a pool on
 - Index 1: *_varName*
@@ -24,16 +24,16 @@ Creates a new resource pool with the given parameters.
         - Index 0: \<NUMBER\> The amount by which you want to alter the pool
         - Index 1: \<NUMBER\> The delay between alterations in seconds
 
-### Return
+**-- Return**
 
 false on failure, true on success
 
-### Example
+**-- Example**
 
     // creates resource pool "pool" on object box1 with limit of 500 that will decay  (subtract) 20 resources every 90 seconds
     [box1, "pool", 500, 2, [20,90]] call DSY_rpf_fnc_createPool;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_created
 > called at successful creation
@@ -44,13 +44,13 @@ DSY_rpf_destroyed
 
 ## DSY_rpf_fnc_alterPool
 
-### Use
+**-- Use**
 
 Alters pool _varName on object _obj by _amount with _methods
 
 Adds or subtracts an amount from the given pool on the given object. Option given to choose between addition and subtraction, as well as the method of handling an overflow (see Index 3).
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that the pool you want to alter is on
 - Index 1: *_varName*
@@ -62,11 +62,11 @@ Adds or subtracts an amount from the given pool on the given object. Option give
     - Array is in format: [_mathOperation,_overflowMethod]
         - Index 0: \<BOOLEAN\> True if subtraction, false if addition (default false)  
         - Index 1: \<BOOLEAN\> True if reject an alteration over the limit, false if clamp the alteration to the limit (default false) 
-### Return
+**-- Return**
 
 false on failure, final altered amount on success
 
-### Example
+**-- Example**
 
     // subtracts 20 from "pool" on box1 and clamps if it exceeds the limits. returns (current value of pool - 20) if not clamped, returns lower bound (always 0) if clamped
     [box1,"pool",20,[true,false]] call DSY_rpf_fnc_alterPool;
@@ -74,7 +74,7 @@ false on failure, final altered amount on success
     // adds 45 to "pool" on bag12 and rejects it if it exceeds the limits. returns (current value of pool + 45) if not rejected, false if rejected
     [bag12,"pool",45,[false,true]] call DSY_rpf_fnc_alterPool;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_onIce
 > raised on failure of alteration
@@ -93,29 +93,29 @@ DSY_rpf_uBound
 
 ## DSY_rpf_fnc_freezePool
 
-### Use
+**-- Use**
 
 Halts all alterations (addition/subtraction) on a given pool. 
 > NOTE: This does not interrupt delay/renew timers, it only halts the alteration call they make.
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that the pool you want to freeze is on
 - Index 1: *_varName*
     - \<STRING\> The name of the pool you want to freeze
 
-### Return
+**-- Return**
 
 true if the pool has been frozen, false if it has been unfrozen
 
-### Example
+**-- Example**
 
     // if not already frozen, returns true
     [box1,"pool"] call DSY_rpf_fnc_freezePool;
     // calling again after returns false
     [box1,"pool"] call DSY_rpf_fnc_freezePool;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_frozen
 > raised if the pool was frozen
@@ -126,26 +126,26 @@ DSY_rpf_unfrozen
 
 ## DSY_rpf_fnc_removePool
 
-### Use
+**-- Use**
 
 Removes the pool with the given name from the object.
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that the pool you want to alter is on
 - Index 1: *_varName*
     - \<STRING\> The name of the pool you want to alter
 
-### Return
+**-- Return**
 
 false on failure, true on success
 
-### Example
+**-- Example**
 
     // removes "pool" resource pool from box1
     [box1,"pool"] call DSY_rpf_fnc_removePool;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_removed
 > raised upon removal of a pool
@@ -155,22 +155,22 @@ DSY_rpf_removed
 ## DSY_rpf_fnc_renewPool
 > **NOTE: For a more convenient alternative, see [poolSetRenew]().**
 ***
-### Use
+**-- Use**
 
 Adds to a pool given the pool's internally set rate. Loops until the pool's internally set renew status changes.
 
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that the pool you want to begin renewing is on
 - Index 1: *_varName*
     - \<STRING\> The name of the pool you want to renew
 
-### Return
+**-- Return**
 
 none
 
-### Example
+**-- Example**
 
     // will renew by internally given rate
     [box1, "pool"] call DSY_rpf_fnc_decayPool;
@@ -185,22 +185,22 @@ DSY_rpf_renewed
 ## DSY_rpf_fnc_decayPool
 > **NOTE: For a more convenient alternative, see [poolSetDecay]().**
 ***
-### Use
+**-- Use**
 
 Subtracts from a pool given the pool's internally set rate. Loops until the pool's internally set decay status changes.
 
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that the pool you want to begin decaying is on
 - Index 1: *_varName*
     - \<STRING\> The name of the pool you want to decay
 
-### Return
+**-- Return**
 
 none
 
-### Example
+**-- Example**
 
     // will decay by internally given rate
     [box1, "pool"] call DSY_rpf_fnc_decayPool;
@@ -216,11 +216,11 @@ DSY_rpf_decayed
 
 ## DSY_rpf_fnc_alterAllPools
 
-### Use
+**-- Use**
 
 Alters all resource pools on an object by the given amount and methods.
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object you want to alter all the pools of
 - Index 1: *_amount*
@@ -231,17 +231,17 @@ Alters all resource pools on an object by the given amount and methods.
         - Index 0: True if subtraction, false if addition (default false) \<BOOLEAN\> 
         - Index 1: True if reject an alteration over the limit, false if clamp the alteration to the limit (default false) \<BOOLEAN\>
 
-### Return
+**-- Return**
 
 false on error, true on successful execution
 
-### Example
+**-- Example**
 
     // assuming box1 has pools: "pool", "pool1", and "pool2",
     // this code subtracts 30 from "pool", "pool1", and "pool2", and clamps it to 0 if the alteration would exceed it
     [box1,30,[true,false]] call DSY_rpf_fnc_alterAllPools;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_alteredAll
 > called once at the end of the alterAll execution
@@ -252,24 +252,24 @@ DSY_rpf_altered
 
 ## DSY_rpf_fnc_removeAllPools
 
-### Use
+**-- Use**
 
 Removes all pools from the given object.
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that you want to remove all pools from
 
-### Return
+**-- Return**
 
 false on failure, true on success
 
-### Example
+**-- Example**
 
     // removes all pools from object box1
     box1 call DSY_rpf_fnc_removeAllPools;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_removedAll
 > raised upon removal of all pools from an object
@@ -280,14 +280,14 @@ DSY_rpf_removedAll
 
 ## DSY_rpf_fnc_poolSetLimit
 
-### Use
+**-- Use**
 
 Allows manual editing of an initialized pool's limit.
 > Will clamp to 2^16 (65,536). If you need more you should reconsider your situation.
 
 > If the new limit is lower than the current value stored in the pool, it can be freely subtracted from. **However: If you use both the add & clamp methods, it will clamp to the new limit.**
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that the pool whose limit you want to change is on
 - Index 1: *_varName*
@@ -295,11 +295,11 @@ Allows manual editing of an initialized pool's limit.
 - Index 2: *_newLimit*
     - \<NUMBER\> The new maximum amount of resource allowed in this pool
 
-### Return
+**-- Return**
 
 false on error, true on success
 
-### Example
+**-- Example**
 
     // whatever the limit was before, it sets it to 5000
     [box1,"pool",5000] call DSY_rpf_fnc_poolSetLimit;
@@ -307,7 +307,7 @@ false on error, true on success
     // clamps to 65536
     [box1,"pool",70000] call DSY_rpf_fnc_poolSetLimit;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_setLimit
 > raised upon successful execution of poolSetLimit
@@ -316,13 +316,13 @@ DSY_rpf_setLimit
 
 ## DSY_rpf_fnc_poolSetRate
 
-### Use
+**-- Use**
 
 Allows for manual changing of the internally stored rate values without calling any functions.
 
 Can be used for altering the rate of renew/decay while the pool is renewing/decaying.
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that you want to create a pool on
 - Index 1: *_varName*
@@ -333,16 +333,16 @@ Can be used for altering the rate of renew/decay while the pool is renewing/deca
         - Index 0: \<NUMBER\> The amount by which you want to alter the pool
         - Index 1: \<NUMBER\> The delay between alterations in seconds
 
-### Return
+**-- Return**
 
 false on failure, true on success
 
-### Example
+**-- Example**
 
     // sets rate to 50 resources every 2 seconds.
     [box1,"pool",[50,2]] call DSY_rpf_fnc_poolSetRate;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_setRate
 > raised upon successful execution of poolSetRate
@@ -351,12 +351,12 @@ DSY_rpf_setRate
 
 ## DSY_rpf_fnc_poolSetRenew
 
-### Use
+**-- Use**
 
 Sets the pool's internal renew/decay status
 to renew and calls [renewPool]() with an optional given rate.
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that the pool you want to renew is on
 - Index 1: *_varName*
@@ -367,11 +367,11 @@ to renew and calls [renewPool]() with an optional given rate.
         - Index 0: \<NUMBER\> the amount you want to add to the pool each time
         - Index 1: \<NUMBER\> the amount of time between additions
 
-### Return
+**-- Return**
 
 false on error, true on success
 
-### Example
+**-- Example**
 
     // adds 50 every 2 seconds
     [box1,"pool",[50,2]] call DSY_rpf_fnc_poolSetRenew;
@@ -379,7 +379,7 @@ false on error, true on success
     // uses the internal array
     [box1,"pool",[]] call DSY_rpf_fnc_poolSetRenew;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_setRenew
 > raised on successful execution of poolSetRenew
@@ -388,11 +388,11 @@ DSY_rpf_setRenew
 
 ## DSY_rpf_fnc_poolSetDecay
 
-### Use
+**-- Use**
 
 Sets the pool's internal renew/decay status and calls [decayPool]() with a given rate.
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that the pool you want to decay is on
 - Index 1: *_varName*
@@ -403,11 +403,11 @@ Sets the pool's internal renew/decay status and calls [decayPool]() with a given
         - Index 0: \<NUMBER\> the amount you want to subtract from the pool each time
         - Index 1: \<NUMBER\> the amount of time between subtractions
 
-### Return
+**-- Return**
 
 false on error, true on success
 
-### Example
+**-- Example**
 
     // subtracts 50 every 2 seconds
     [box1,"pool",[50,2]] call DSY_rpf_fnc_poolSetDecay;
@@ -415,7 +415,7 @@ false on error, true on success
     // uses the internal array
     [box1,"pool",[]] call DSY_rpf_fnc_poolSetDecay;
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_setDecay
 > raised on successful execution of poolSetDecay
@@ -424,21 +424,21 @@ DSY_rpf_setDecay
 
 ## DSY_rpf_fnc_poolStopRD
 
-### Use
+**-- Use**
 
 Halts any currently looping renew/decay functions. Leaves rate unaffected.
 
-### Parameters
+**-- Parameters**
 - Index 0: *_obj*
     - \<OBJECT\> The object that the pool you want to stop R/D looping on is on
 - Index 1: *_varName*
     - \<STRING\> The name of the pool you want to stop R/D looping for
 
-### Return
+**-- Return**
 
 false on failure, true on success
 
-### Example
+**-- Example**
 
     // stops renew/decay loops, if any.
     // otherwise will just set the renew/decay identifier value (see below) to 0
@@ -446,7 +446,7 @@ false on failure, true on success
 
 [R/D identifier value]()
 
-### CBA Events
+**-- CBA Events**
 
 DSY_rpf_poolStopRD
 > raised upon successful execution of poolStopRD
@@ -457,13 +457,13 @@ DSY_rpf_poolStopRD
 
 ## DSY_rpf_fnc_raiseEvent
 You may absolutely take and use this in your own mods if you like. No credit necessary.
-### Use
+**-- Use**
 
-Shorthand method of calling CBA Events on different machines.
+Shorthand method of calling CBA Events** on different machines.
 
 
 
-### Parameters
+**-- Parameters**
 - Index 0: *_name*
     - \<STRING\> Desc
 - Index 1: *_params*
@@ -479,11 +479,11 @@ Shorthand method of calling CBA Events on different machines.
         - 5 : [target event](https://cbateam.github.io/CBA_A3/docs/files/CBA events/fnc_targetEvent-sqf.html)
         - 6 : [turret event](https://cbateam.github.io/CBA_A3/docs/files/CBA events/fnc_turretEvent-sqf.html)
 
-### Return
+**-- Return**
 
 none
 
-### Example
+**-- Example**
 
     // raises "eventName" on the local machine and passes [_param1,_param2] to the event handler function (see below)
     ["eventName",[_param1,_param2],0] call DSY_rpf_fnc_raiseEvent;
@@ -492,7 +492,7 @@ none
 
 [Event Handlers (CBA)](https://cbateam.github.io/CBA_A3/docs/files/CBA events/fnc_addEventHandler-sqf.html)
 
-### CBA Events
+**-- CBA Events**
 
 none
 ***
