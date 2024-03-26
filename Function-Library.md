@@ -1,5 +1,7 @@
 # General Functions
 
+[More Human-Readable Functions Library](https://anderanged.github.io/Daisys-ResourcePool-Framework/)
+
 ### DSY_rpf_fnc_createPool
 
 **-- Use --**
