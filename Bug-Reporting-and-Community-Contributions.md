@@ -4,13 +4,13 @@ If it were not clear, that is an invitation to make modifications and add featur
 
 With that in mind, please consider the following guidelines:
 
-### If Reporting a Bug
+### Reporting a Bug
 When writing your report in the [Issues](https://github.com/Anderanged/Daisys-ResourcePool-Framework/issues) tab:
 - Describe the scenario in as much detail as is needed to recreate the scripted event. 
 - Include the script that errored (if possible).
 - Include the .rpt file associated with the game session that the error occurred (if possible).
 
-### If Wanting to Contribute
+### Wanting to Contribute
 - Your idea must be in-line with the [purpose of this repository.](https://github.com/Anderanged/Daisys-ResourcePool-Framework/blob/main/README.md#purpose)
 - Keep functions to the [quality standards set by CBA.](https://github.com/CBATeam/CBA_A3/wiki/Submitting-Content#quality-standards)
 - Fork the repository, make your modifications, and create a pull request.
