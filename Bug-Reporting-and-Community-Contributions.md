@@ -15,6 +15,7 @@ When writing your report in the [Issues](https://github.com/Anderanged/Daisys-Re
 - Keep functions to the [quality standards set by CBA.](https://github.com/CBATeam/CBA_A3/wiki/Submitting-Content#quality-standards)
 - Fork the repository, make your modifications, and create a pull request.
 - If the impact of the change you made is not self evident, you need to explain your reasoning for the change.
+- Document your functions so NDocs can read it! Here is a [template and example]().
 
 To echo CBATeam, the less work I have to do to bring your contributions to standard, or recreate your errors and bugs, the more likely your suggestions are to be added.
 
