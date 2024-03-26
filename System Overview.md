@@ -20,6 +20,8 @@ Stores the renew/decay ID number and rate array.
 - Rate array is an array in format: [_amount, _time]
     - _amount : the amount of supply to renew/decay
     - _time : the time in seconds to wait before renewing/decaying
+#### "name_poolInit"
+Set to true when createPool has executed successfully. 
 
 ## Functions and Variable & Event Locality 
 
