@@ -10,6 +10,12 @@ Certain addons may want to incorporate an action or ability that has a cost, or 
 
 Feature and optimization suggestions, as well as general bug reports and feedback, are greatly appreciated and encouraged. 
 
+## Links
+
+[Wiki](https://github.com/Anderanged/Daisys-ResourcePool-Framework/wiki)
+[Function Library](https://anderanged.github.io/Daisys-ResourcePool-Framework/)
+[Bug Reporting & Contributing](https://github.com/Anderanged/Daisys-ResourcePool-Framework/wiki/Bug-Reporting-and-Community-Contributions)
+
 ## Roadmap
 
 #### Published Addons:
