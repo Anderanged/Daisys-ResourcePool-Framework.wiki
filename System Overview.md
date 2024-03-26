@@ -1,19 +1,16 @@
 
 ## Pool Variables
 
-Each pool is outfitted with several standard variables that store different information about the pool for use in basic functions. They are all based on the player-specified string _varName set when using the [createPool](https://github.com/Anderanged/Daisys-ResourcePool-Framework/blob/main/wiki/functions/createPool.md) function. 
+Each pool is outfitted with several standard variables that store different information about the pool for use in basic functions. They are all based on the player-specified string _varName set when using the [createPool](https://anderanged.github.io/Daisys-ResourcePool-Framework/#File:Creation/fn_createPool.sqf) function. 
 
 The following list assumes that the pool has been created with a name of "name":
 
 #### "name"
-Stores the current value of the resource pool.
-> Lower limit is always 0. 
+Stores the current value of the resource pool. Lower limit is always 0. 
 #### "name_limit"
-Stores the maximum value able to be held in the resource pool.
-> Player defined. Maximum 65,536 (2^16)
+Stores the maximum value able to be held in the resource pool. Player defined. Maximum 65,536 (2^16).
 #### "name_frozen"
-Stores the boolean frozen state of the pool.
-> True when frozen, false when unfrozen
+Stores the boolean frozen state of the pool. See [freezePool](https://anderanged.github.io/Daisys-ResourcePool-Framework/#File:Altering/fn_freezePool.sqf). True when frozen, false when unfrozen.
 #### "name_RD_Array"
 Stores the renew/decay ID number and rate array.
 - the renew/decay ID number is a number between 0 and 2:    
@@ -26,7 +23,7 @@ Stores the renew/decay ID number and rate array.
 
 ## Functions and Variable & Event Locality 
 
-There are two options for variable and CBA event locality in this mod: [Local and Public.](https://github.com/Anderanged/Daisys-ResourcePool-Framework/wiki/Local-vs-Public) They are selected through the use of the public or local functions.
+There are two options for variable and CBA event locality in this mod: [Local and Public](https://github.com/Anderanged/Daisys-ResourcePool-Framework/wiki/Local-vs-Public). They are selected through the use of the public or local functions.
 
 #### Public Functions
 - Broadcasts variables over network to all machines
