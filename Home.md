@@ -2,16 +2,6 @@
 
 ![rpf_icon_128](https://github.com/Anderanged/Daisys-ResourcePool-Framework/assets/92063434/fc885392-e5a0-422b-8238-9041e78252a8)
 
-This repository documents the addons for the Arma 3 Mod with the above name. 
-
-## Overview
-
-Certain addons may want to incorporate an action or ability that has a cost, or draws from a pool of some resource. Generally, any incorporation of this cost-based ability requires in-mod development of its own system of a resource pool to draw from, a subtraction and/or addition function, limits, etc. This all results in many decentralized systems used to manage individual resource pools and their alterations. This mod aims to centrilize all the systems necessary for creation, management, and interaction with resource pools into a scriptable framework that can be easily optimized with minimal change to dependent mods.
-
-Feature and optimization suggestions, as well as general bug reports and feedback, are greatly appreciated and encouraged. 
-
-## Links
-
 [Wiki](https://github.com/Anderanged/Daisys-ResourcePool-Framework/wiki)
 
 [Function Library](https://anderanged.github.io/Daisys-ResourcePool-Framework/)
@@ -19,6 +9,12 @@ Feature and optimization suggestions, as well as general bug reports and feedbac
 [System Overview](https://github.com/Anderanged/Daisys-ResourcePool-Framework/wiki/System-Overview)
 
 [Bug Reporting & Contributing](https://github.com/Anderanged/Daisys-ResourcePool-Framework/wiki/Bug-Reporting-and-Community-Contributions)
+
+## Overview
+
+Certain addons may want to incorporate an action or ability that has a cost, or draws from a pool of some resource. Generally, any incorporation of this cost-based ability requires in-mod development of its own system of a resource pool to draw from, a subtraction and/or addition function, limits, etc. This all results in many decentralized systems used to manage individual resource pools and their alterations. This mod aims to centrilize all the systems necessary for creation, management, and interaction with resource pools into a scriptable framework that can be easily optimized with minimal change to dependent mods.
+
+Feature and optimization suggestions, as well as general bug reports and feedback, are greatly appreciated and encouraged. 
 
 ## Roadmap
 
