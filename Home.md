@@ -1,6 +1,6 @@
 # [RPF] Resource Pool Framework 
 
-![rpf_icon_128](https://github.com/Anderanged/Daisys-ResourcePool-Framework/assets/92063434/fc885392-e5a0-422b-8238-9041e78252a8)
+![rpf_clipLogo_256](https://github.com/Anderanged/Daisys-ResourcePool-Framework/assets/92063434/17c96379-dd9e-470a-9407-9595519b3b8a)
 
 [Wiki](https://github.com/Anderanged/Daisys-ResourcePool-Framework/wiki)
 
